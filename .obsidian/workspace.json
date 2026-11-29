@@ -13,6 +13,21 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "考研英语/作文/小作文.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "小作文"
+            }
+          },
+          {
+            "id": "3de517c6f2d978a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "考研英语/作文/小作文训练.md",
                 "mode": "source",
                 "source": false,
@@ -148,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研英语/作文/小作文训练.md",
+                "file": "考研英语/作文/小作文.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,6 +204,8 @@
   },
   "active": "ba3020c33d0118ea",
   "lastOpenFiles": [
+    "考研英语/作文/小作文训练.md",
+    "考研英语/作文/小作文.md",
     "408/真题复盘/克服薄弱题型.md",
     "附件/克服薄弱题型 13.png",
     "408/计算机网络/每日一题/9月.md",

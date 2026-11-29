@@ -1,63 +1,47 @@
 {
   "main": {
-    "id": "93e34cfe25c16652",
+    "id": "512e9f167349c060",
     "type": "split",
     "children": [
       {
-        "id": "378cb0222d920831",
+        "id": "3296e20f75719ec4",
         "type": "tabs",
         "children": [
           {
-            "id": "935956e3531a296d",
+            "id": "1e45d8ea5bfc25bd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研数学/真题复盘/错题分类（2012-2024）.md",
+                "file": "考研数学/数学考点总结及薄弱点突破/计算技巧.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "错题分类（2012-2024）"
-            }
-          },
-          {
-            "id": "5bd824211867c0bf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "考研数学/真题复盘/数学｜2013年真题.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "数学｜2013年真题"
+              "title": "计算技巧"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "d983b0a5176be7d3",
+    "id": "5f659419e2f90095",
     "type": "split",
     "children": [
       {
-        "id": "898c3bc4ff3cc428",
+        "id": "24dd43063eb86da3",
         "type": "tabs",
         "children": [
           {
-            "id": "c27bfec7fc064f8d",
+            "id": "33b38da14d580c05",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTime",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -67,12 +51,12 @@
             }
           },
           {
-            "id": "930c9a8762d84317",
+            "id": "4e1210a0b4d09d9a",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#英语一",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -84,11 +68,14 @@
             }
           },
           {
-            "id": "673797416b395aee",
+            "id": "520e1f34d89bb7cb",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
@@ -97,52 +84,27 @@
       }
     ],
     "direction": "horizontal",
-    "width": 265.5
+    "width": 300
   },
   "right": {
-    "id": "b0f1c0ec31f196fc",
+    "id": "ff317d803b42f79d",
     "type": "split",
     "children": [
       {
-        "id": "be30a1a84c5db28c",
+        "id": "10881835487ed820",
         "type": "tabs",
         "children": [
           {
-            "id": "422a91bd4c59fd11",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "考研数学/真题复盘/数学｜2013年真题.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "大纲"
-            }
-          },
-          {
-            "id": "a82d22af492e0ebf",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
-            "id": "1d4ff8a2a75e71f8",
+            "id": "0f9c27a277da4cf7",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "考研英语/阅读/不会翻译.md",
-                "collapseAll": false,
-                "extraContext": true,
+                "file": "考研数学/数学考点总结及薄弱点突破/计算技巧.md",
+                "collapseAll": true,
+                "extraContext": false,
                 "sortOrder": "alphabetical",
-                "showSearch": true,
+                "showSearch": false,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
@@ -152,7 +114,21 @@
             }
           },
           {
-            "id": "b24dea86583841e4",
+            "id": "6b7a154616446acb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "考研数学/数学考点总结及薄弱点突破/数学薄弱点突破.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "a89c2b4d0c083330",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -167,101 +143,54 @@
             }
           },
           {
-            "id": "bea86db8338afbea",
+            "id": "bc032646a0529b47",
             "type": "leaf",
             "state": {
-              "type": "all-properties",
+              "type": "outline",
               "state": {
-                "sortOrder": "frequency",
+                "file": "考研数学/数学考点总结及薄弱点突破/计算技巧.md",
+                "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
-              "icon": "lucide-ghost",
-              "title": "all-properties"
+              "icon": "lucide-list",
+              "title": "大纲"
             }
           },
           {
-            "id": "9e8ecf48fa3f488e",
+            "id": "3560700985f052e3",
             "type": "leaf",
             "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "考研英语/翻译/2013年翻译.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "出链"
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 451.1666259765625
+    "width": 389.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:新建数据库": false,
-      "obsidian-git:Open Git source control": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false,
       "templater-obsidian:Templater": false
     }
   },
-  "active": "a82d22af492e0ebf",
+  "active": "1e45d8ea5bfc25bd",
   "lastOpenFiles": [
-    "考研数学/真题复盘/错题分类（2012-2024）.md",
-    "考研数学/真题复盘/数学｜2023年真题.md",
-    "考研数学/真题复盘/考前自检清单.md",
-    "考研数学/真题复盘/数学｜2019年真题.md",
-    "考研数学/真题复盘/数学｜2018年真题.md",
-    "考研数学/真题复盘/数学｜2016年真题.md",
-    "考研数学/真题复盘/数学｜2015年真题.md",
-    "附件/Pasted image 20261129110742.png",
-    "考研数学/真题复盘/数学｜2014年真题.md",
-    "考研数学/真题复盘/数学｜2013年真题.md",
-    "考研英语/作文/小作文.md",
-    "考研英语/收集/作文模板/英语作文.md",
-    "408/计算机组成原理/第七章/CO-OS DMA方式.md",
-    "考研英语/收集/作文模板/小作文高分模版.pdf",
-    "考研英语/2.27考研英语小作文模板（英一英二通用）.pdf",
-    "408/数据结构/第八章/第八章 交换排序.md",
-    "考研英语/27考研英语小作文模板.pdf",
-    "考研英语/考研英语作文真题题目汇总.pdf",
-    "考研英语/翻译/2011年翻译.md",
-    "考研英语/翻译/2013年翻译.md",
-    "408/操作系统/第三章/虚拟存储器与Cache的比较.md",
-    "408/真题复盘/2024.md",
-    "408/数据结构/第六章/第六章 图的存储及基本操作.md",
-    "408/数据结构/第八章/第八章 归并排序.md",
-    "附件/第六章 图的存储及基本操作-4.png",
-    "附件/第六章 图的存储及基本操作-3.png",
-    "附件/第六章 图的存储及基本操作-2.png",
-    "附件/第六章 图的存储及基本操作-1.png",
-    "附件/第六章 图的存储及基本操作.png",
-    "408/真题复盘/2025.md",
-    "408/真题复盘/2026.md",
-    "408/真题复盘/2022.md",
-    "408/真题复盘/2023 遗忘多.md",
-    "408/真题复盘/2021.md",
-    "408/数据结构/第八章/第八章 外部排序.md",
-    "408/真题复盘/克服薄弱题型.md",
-    "附件/第八章 归并排序.png",
-    "附件/排序小结.png",
-    "附件/小作文训练2024.png",
-    "附件/2026 45.png",
-    "考研数学/[大观]一元积分计算知识点 .pdf",
-    "考研英语/收集/作文模板/大作文高分模板.pdf",
-    "考研英语/27考研英语大作文模板.pdf",
-    "绘图/KMP.drawio",
-    "考研英语/英语二真题/2026考研（英语二）试题.pdf",
-    "考研英语/英语二真题/2011年考研英语二真题（可复制搜索查词）.pdf",
-    "未命名.canvas"
+    "考研数学/数学考点总结及薄弱点突破/一元积分小观.md",
+    "考研数学/数学考点总结及薄弱点突破/数学薄弱点突破.md",
+    "考研数学/数学考点总结及薄弱点突破/计算技巧.md"
   ]
 }

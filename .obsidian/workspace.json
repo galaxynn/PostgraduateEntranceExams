@@ -8,18 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1e45d8ea5bfc25bd",
+            "id": "ba3020c33d0118ea",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "408/真题复盘/克服薄弱题型.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "克服薄弱题型"
+              "title": "新标签页"
             }
           }
         ]
@@ -84,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 225.5
+    "width": 275.5
   },
   "right": {
     "id": "ff317d803b42f79d",
@@ -148,7 +143,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/真题复盘/克服薄弱题型.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -187,8 +181,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "1e45d8ea5bfc25bd",
+  "active": "33b38da14d580c05",
   "lastOpenFiles": [
+    "408/真题复盘/克服薄弱题型.md",
     "附件/克服薄弱题型 13.png",
     "408/计算机网络/每日一题/9月.md",
     "408/真题复盘/2009.md",

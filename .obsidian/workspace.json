@@ -8,52 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3f03f693a0d22732",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "408/真题复盘/2011.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "2011"
-            }
-          },
-          {
             "id": "ebdbca1779c5cbdd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研英语/作文/小作文训练.md",
+                "file": "考研英语/作文/小作文.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "小作文训练"
-            }
-          },
-          {
-            "id": "0c4d5903e58fb03f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "408/数据结构/第一章/第一章 笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "第一章 笔记"
+              "title": "小作文"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -179,7 +148,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研英语/作文/小作文训练.md",
+                "file": "考研英语/作文/小作文.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -220,9 +189,11 @@
   },
   "active": "ebdbca1779c5cbdd",
   "lastOpenFiles": [
-    "408/操作系统/第五章/第五章 5.2磁盘高速缓存与缓冲区.md",
+    "考研英语/作文/大作文方法论.md",
+    "考研英语/作文/小作文训练.md",
     "408/真题复盘/2011.md",
     "408/数据结构/第一章/第一章 笔记.md",
+    "408/操作系统/第五章/第五章 5.2磁盘高速缓存与缓冲区.md",
     "408/真题复盘/记录.md",
     "408/真题复盘/2010.md",
     "附件/2010.png",
@@ -245,8 +216,6 @@
     "408/真题复盘/2021.md",
     "408/真题复盘/2022.md",
     "408/真题复盘/2023 遗忘多.md",
-    "408/真题复盘/2024.md",
-    "408/真题复盘/2025.md",
     "附件/克服薄弱题型 13.png"
   ]
 }

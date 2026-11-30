@@ -21,6 +21,36 @@
               "icon": "lucide-file",
               "title": "2010"
             }
+          },
+          {
+            "id": "d935c589bf6833ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "408/操作系统/第三章/第三章 3.1.3 基本分页存储管理.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "第三章 3.1.3 基本分页存储管理"
+            }
+          },
+          {
+            "id": "5451da004e3f0aab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "408/操作系统/第三章/第三章 虚拟存储器 分页式虚拟存储器-请求分页系统.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "第三章 虚拟存储器 分页式虚拟存储器-请求分页系统"
+            }
           }
         ]
       }
@@ -84,7 +114,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 296.16668701171875
+    "width": 462.8333435058594
   },
   "right": {
     "id": "ff317d803b42f79d",
@@ -172,7 +202,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 430.5
+    "width": 404.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -187,11 +217,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "bc032646a0529b47",
+  "active": "40fc673a012064fc",
   "lastOpenFiles": [
+    "408/操作系统/第三章/第三章 虚拟存储器 分页式虚拟存储器-请求分页系统.md",
+    "408/真题复盘/2010.md",
+    "408/操作系统/第三章/第三章 3.1.3 基本分页存储管理.md",
     "408/真题复盘/2009.md",
     "408/真题复盘/2011.md",
-    "408/真题复盘/2010.md",
     "408/真题复盘/2012.md",
     "408/真题复盘/积压待复习的项目记录.md",
     "408/真题复盘/20xx.md",
@@ -213,8 +245,6 @@
     "408/真题复盘/2026.md",
     "考研数学/真题复盘/数学｜2021年真题.md",
     "考研数学/真题复盘/错题分类（2012-2024）.md",
-    "考研数学/真题复盘/数学｜2020年真题.md",
-    "考研数学/真题复盘/数学｜2017年真题.md",
     "附件/克服薄弱题型 13.png"
   ]
 }

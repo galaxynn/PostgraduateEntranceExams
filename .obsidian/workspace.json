@@ -52,7 +52,8 @@
               "title": "第一章 笔记"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -178,7 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/真题复盘/2011.md",
+                "file": "408/操作系统/第五章/第五章 5.2磁盘高速缓存与缓冲区.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,12 +218,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "3f03f693a0d22732",
+  "active": "ebdbca1779c5cbdd",
   "lastOpenFiles": [
-    "408/操作系统/第五章/第五章 5.2磁盘高速缓存与缓冲区.md",
     "408/真题复盘/2011.md",
-    "408/真题复盘/记录.md",
     "408/数据结构/第一章/第一章 笔记.md",
+    "408/操作系统/第五章/第五章 5.2磁盘高速缓存与缓冲区.md",
+    "408/真题复盘/记录.md",
     "408/真题复盘/2010.md",
     "附件/2010.png",
     "408/操作系统/第三章/第三章 虚拟存储器 分页式虚拟存储器-请求分页系统.md",

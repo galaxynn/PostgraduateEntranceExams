@@ -53,7 +53,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -179,7 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研英语/作文/大作文方法论.md",
+                "file": "考研英语/作文/大作文训练.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,10 +218,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "803a97e4fd292b37",
+  "active": "954b280acbd3d0d2",
   "lastOpenFiles": [
-    "考研英语/作文/大作文训练.md",
     "考研英语/作文/大作文方法论.md",
+    "考研英语/作文/大作文训练.md",
     "408/真题复盘/2015.md",
     "408/计算机组成原理/第六章/第六章 6.2总线事务和总线定时.md",
     "408/真题复盘/2014.md",

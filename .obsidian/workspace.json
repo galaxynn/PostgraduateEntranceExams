@@ -53,7 +53,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -179,7 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/计算机组成原理/第六章/第六章 6.2总线事务和总线定时.md",
+                "file": "408/真题复盘/2015.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,8 +218,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "627fc824a46d4fd3",
+  "active": "954b280acbd3d0d2",
   "lastOpenFiles": [
+    "408/计算机组成原理/第六章/第六章 6.2总线事务和总线定时.md",
     "408/真题复盘/2015.md",
     "408/真题复盘/2014.md",
     "408/真题复盘/考点记录.md",
@@ -247,7 +248,6 @@
     "408/真题复盘/2025.md",
     "408/真题/14.pdf",
     "408/真题复盘/2022.md",
-    "408/进度.md",
     "408/真题/21.pdf",
     "408/真题/16.pdf",
     "408/真题复盘/408大题记录.xlsx",

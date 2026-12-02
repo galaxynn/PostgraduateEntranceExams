@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/真题复盘/克服薄弱题型.md",
+                "file": "408/真题复盘/2018.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "克服薄弱题型"
+              "title": "2018"
             }
           }
         ]
@@ -148,7 +148,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/真题复盘/克服薄弱题型.md",
+                "file": "408/真题复盘/2018.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,10 +189,10 @@
   },
   "active": "4cf84f9353290f41",
   "lastOpenFiles": [
-    "408/真题复盘/大题错题与改进分析（按题型）.md",
     "408/真题复盘/2017.md",
-    "408/计算机组成原理/第五章/第五章 5.6流水线的冒险与处理.md",
     "408/真题复盘/克服薄弱题型.md",
+    "408/真题复盘/大题错题与改进分析（按题型）.md",
+    "408/计算机组成原理/第五章/第五章 5.6流水线的冒险与处理.md",
     "408/数据结构/第八章/第八章 归并排序.md",
     "408/数据结构/第八章/第八章 基数排序.md",
     "408/数据结构/第八章/第八章 计数排序.md",

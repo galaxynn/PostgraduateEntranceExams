@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研英语/作文/图画、文字作文训练.md",
+                "file": "考研英语/作文/大作文方法论.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "图画、文字作文训练"
+              "title": "大作文方法论"
             }
           },
           {
@@ -37,8 +37,7 @@
               "title": "图画作文 和 文字作文"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -164,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研英语/作文/图画作文 和 文字作文.md",
+                "file": "考研英语/作文/大作文方法论.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,8 +202,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d4e12a616e073199",
+  "active": "8d208fe9826190c7",
   "lastOpenFiles": [
+    "考研英语/作文/小作文训练.md",
+    "考研英语/作文/大作文方法论.md",
     "考研英语/作文/图画、文字作文训练.md",
     "考研英语/作文/图画作文 和 文字作文.md",
     "考研英语/作文/大作文训练.md",
@@ -218,8 +219,6 @@
     "考研英语/作文/小作文.md",
     "考研英语/作文/积累.md",
     "考研英语/作文/万能理由.md",
-    "考研英语/作文/小作文训练.md",
-    "考研英语/作文/大作文方法论.md",
     "考研英语/27考研英语小作文模板.pdf",
     "考研政治/政治规划.md",
     "考研政治/会议.md",

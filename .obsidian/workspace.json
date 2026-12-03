@@ -23,48 +23,18 @@
             }
           },
           {
-            "id": "acbc08b1391101aa",
+            "id": "21c12d49394e7b01",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研数学/真题复盘/数学｜2021年真题.md",
+                "file": "考研数学/真题复盘/数学｜2023年真题.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "数学｜2021年真题"
-            }
-          },
-          {
-            "id": "39cf78c7e1023253",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "考研数学/真题复盘/数学｜2020年真题.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "数学｜2020年真题"
-            }
-          },
-          {
-            "id": "832d6ea1f71c304b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "考研数学/真题复盘/数学｜2016年真题.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "数学｜2016年真题"
+              "title": "数学｜2023年真题"
             }
           }
         ],
@@ -194,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研数学/真题复盘/数学｜2021年真题.md",
+                "file": "考研数学/真题复盘/数学｜2023年真题.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,11 +203,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "acbc08b1391101aa",
+  "active": "21c12d49394e7b01",
   "lastOpenFiles": [
     "考研数学/真题复盘/错题分类（2012-2024）.md",
-    "考研数学/真题复盘/数学｜2020年真题.md",
+    "考研数学/真题复盘/数学｜2022年真题.md",
     "考研数学/真题复盘/数学｜2016年真题.md",
+    "考研数学/真题复盘/数学｜2020年真题.md",
+    "考研数学/真题复盘/数学｜2021年真题.md",
     "考研数学/真题复盘/数学｜2015年真题.md",
     "考研数学/多元微分疑惑.md",
     "考研英语/作文/图画作文 和 文字作文.md",
@@ -265,8 +237,6 @@
     "408/真题复盘/大题错题与改进分析（按题型）.md",
     "408/计算机组成原理/第五章/第五章 5.6流水线的冒险与处理.md",
     "408/数据结构/第八章/第八章 归并排序.md",
-    "408/数据结构/第八章/第八章 基数排序.md",
-    "408/数据结构/第八章/第八章 计数排序.md",
     "408/真题复盘/大题错题与改进分析（按题型）.md.tmp.5580.32ca1638e893",
     "408/真题/14.pdf",
     "408/真题/21.pdf",

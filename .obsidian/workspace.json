@@ -37,8 +37,7 @@
               "title": "考前自检清单"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -100,7 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 266.16668701171875
   },
   "right": {
     "id": "ff317d803b42f79d",
@@ -164,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研数学/真题复盘/考前自检清单.md",
+                "file": "考研数学/真题复盘/张四第一套复盘.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,8 +202,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "6aed20d38f8d2a85",
+  "active": "15af3c407ddcfcf0",
   "lastOpenFiles": [
+    "考研数学/真题复盘/考前自检清单.md",
     "考研数学/真题复盘/张四第一套复盘.md",
     "附件/张四第一套复盘 13.png",
     "附件/张四第一套复盘 12-1.png",
@@ -212,7 +212,6 @@
     "附件/Pasted image 20261205105009.png",
     "附件/张四第一套复盘 12.png",
     "附件/张四第一套复盘 9-1.png",
-    "考研数学/真题复盘/考前自检清单.md",
     "附件/张四第一套复盘 10.png",
     "附件/张四第一套复盘 9.png",
     "附件/考前自检清单 1-1.png",

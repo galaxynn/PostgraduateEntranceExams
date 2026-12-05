@@ -187,7 +187,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 331.833251953125
+    "width": 239.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,7 +202,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "33b38da14d580c05",
+  "active": "15af3c407ddcfcf0",
   "lastOpenFiles": [
     "考研英语/2.27考研英语小作文模板（英一英二通用）.pdf",
     "408/计算机组成原理/第一章/第一章 计算机系统的基本组成和性能指标.md",

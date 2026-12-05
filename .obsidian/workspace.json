@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研数学/真题复盘/张四第一套复盘.md",
+                "file": "408/计算机组成原理/第一章/第一章 计算机系统的基本组成和性能指标.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "张四第一套复盘"
+              "title": "第一章 计算机系统的基本组成和性能指标"
             }
           },
           {
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研数学/真题复盘/张四第一套复盘.md",
+                "file": "408/计算机组成原理/第一章/第一章 计算机系统的基本组成和性能指标.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,8 +204,8 @@
   },
   "active": "15af3c407ddcfcf0",
   "lastOpenFiles": [
-    "考研数学/真题复盘/考前自检清单.md",
     "考研数学/真题复盘/张四第一套复盘.md",
+    "考研数学/真题复盘/考前自检清单.md",
     "附件/张四第一套复盘21.png",
     "附件/张四第一套复盘 21.png",
     "附件/张四第一套复盘 17.png",

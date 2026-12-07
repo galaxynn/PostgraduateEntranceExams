@@ -53,18 +53,18 @@
             }
           },
           {
-            "id": "4af9fe09e397ee18",
+            "id": "fad8354fcf743ca3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研数学/真题复盘/数学｜2017年真题.md",
+                "file": "考研数学/真题复盘/数学｜2018年真题.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "数学｜2017年真题"
+              "title": "数学｜2018年真题"
             }
           }
         ],
@@ -194,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "考研数学/真题复盘/数学｜2017年真题.md",
+                "file": "考研数学/真题复盘/数学｜2018年真题.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,9 +233,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "4af9fe09e397ee18",
+  "active": "fad8354fcf743ca3",
   "lastOpenFiles": [
     "考研数学/真题复盘/错题分类（2012-2024）.md",
+    "考研数学/真题复盘/数学｜2017年真题.md",
     "考研数学/真题复盘/数学｜2016年真题.md",
     "考研数学/真题复盘/数学｜2014年真题.md",
     "考研数学/真题复盘/数学｜2024年真题.md",
@@ -272,7 +273,6 @@
     "408/真题复盘/2017.md",
     "考研数学/真题复盘/数学｜2018年真题.md",
     "考研数学/真题复盘/数学｜2020年真题.md",
-    "考研数学/多元微分疑惑.md",
     "考研英语/考研英语作文真题题目汇总.pdf",
     "考研英语/27考研英语小作文模板.pdf",
     "考研政治/一页纸.pdf",

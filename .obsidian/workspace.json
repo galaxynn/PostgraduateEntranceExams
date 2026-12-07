@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/真题复盘/2021.md",
+                "file": "408/真题复盘/2022.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2021"
+              "title": "2022"
             }
           },
           {
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/真题复盘/2021.md",
+                "file": "408/真题复盘/2022.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,9 +204,9 @@
   },
   "active": "4686afc5c2c00ea3",
   "lastOpenFiles": [
+    "408/真题复盘/2021.md",
     "408/计算机组成原理/第五章/第五章 5.5异常和中断机制.md",
     "408/操作系统/第二章/第二章 CPU调度.md",
-    "408/真题复盘/2021.md",
     "408/操作系统/第二章/第二章 进程和线程－进程的状态与转换.md",
     "考研数学/真题复盘/考前自检清单.md",
     "附件/2021 yc.png",

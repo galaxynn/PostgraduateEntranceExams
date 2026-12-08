@@ -37,7 +37,8 @@
               "title": "第四章 4.2文件的物理结构"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -163,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/真题复盘/2025.md",
+                "file": "408/操作系统/第四章/第四章 4.2文件的物理结构.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,10 +203,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "7637d051fc613d42",
+  "active": "c2514388fac70c25",
   "lastOpenFiles": [
-    "408/操作系统/第四章/第四章 4.2文件的物理结构.md",
     "408/真题复盘/2025.md",
+    "408/操作系统/第四章/第四章 4.2文件的物理结构.md",
     "408/操作系统/第四章/第四章 4.2目录与文件.md",
     "408/操作系统/第四章/第四章 4.1文件的逻辑结构.md",
     "408/操作系统/第四章/第四章 4.2文件的操作.md",

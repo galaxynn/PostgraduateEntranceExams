@@ -68,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -194,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/数据结构/第七章/第七章 B+树.md",
+                "file": "408/背背代码.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,15 +233,15 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "99daf88c62bde0df",
+  "active": "83f5918a77248443",
   "lastOpenFiles": [
-    "附件/第七章 B+树.png",
     "408/数据结构/第七章/第七章 B树.md",
     "408/数据结构/第七章/第七章 B+树.md",
+    "408/数据结构/排序.md",
     "408/背背代码.md",
+    "附件/第七章 B+树.png",
     "408/数据结构/第六章/第六章 图的存储及基本操作.md",
     "考研数学/真题复盘/考前自检清单.md",
-    "408/数据结构/排序.md",
     "408/数据结构/第八章/第八章 选择排序.md",
     "附件/背背代码 10.png",
     "附件/背背代码9.png",
@@ -253,7 +253,6 @@
     "附件/背背代码 2.png",
     "附件/背背代码 1.png",
     "考研数学/真题复盘/数学｜2025年真题.md",
-    "附件/考前自检清单 44.png",
     "408/真题复盘/2025.md",
     "考研英语/作文/积累.md",
     "考研英语/作文/万能理由.md",

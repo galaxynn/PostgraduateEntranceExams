@@ -28,13 +28,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/数据结构/第六章/第六章 图的存储及基本操作.md",
+                "file": "408/数据结构/第七章/第七章 B+树.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "第六章 图的存储及基本操作"
+              "title": "第七章 B+树"
+            }
+          },
+          {
+            "id": "f1281e30e600d0c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "408/数据结构/第七章/第七章 B树.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "第七章 B树"
             }
           },
           {
@@ -53,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -179,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/背背代码.md",
+                "file": "408/数据结构/第七章/第七章 B+树.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,13 +233,15 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "83f5918a77248443",
+  "active": "99daf88c62bde0df",
   "lastOpenFiles": [
+    "408/数据结构/第七章/第七章 B树.md",
+    "408/数据结构/第七章/第七章 B+树.md",
+    "408/背背代码.md",
     "408/数据结构/第六章/第六章 图的存储及基本操作.md",
     "考研数学/真题复盘/考前自检清单.md",
     "408/数据结构/排序.md",
     "408/数据结构/第八章/第八章 选择排序.md",
-    "408/背背代码.md",
     "附件/背背代码 10.png",
     "附件/背背代码9.png",
     "附件/背背代码 8.png",
@@ -254,8 +271,6 @@
     "408/操作系统/第五章/第五章 5.2假脱机技术(SPOOLing).md",
     "408/操作系统/第四章/第四章 4.3虚拟文件系统.md",
     "408/真题复盘/大题错题与改进分析（按题型）.md",
-    "408/真题复盘/题目记录.md",
-    "408/真题复盘/克服薄弱题型.md",
     "考研数学/[大观]一元积分计算知识点 .pdf",
     "考研英语/27考研英语大作文模板.pdf",
     "考研英语/2.27考研英语小作文模板（英一英二通用）.pdf",

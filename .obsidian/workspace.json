@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/数据结构/第七章/第七章 B+树.md",
+                "file": "考研英语/作文/小作文.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "第七章 B+树"
+              "title": "小作文"
             }
           }
         ],
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "408/数据结构/第七章/第七章 B+树.md",
+                "file": "考研英语/作文/小作文.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,7 +188,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 260.5
+    "width": 332.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,8 +205,8 @@
   },
   "active": "99daf88c62bde0df",
   "lastOpenFiles": [
-    "408/数据结构/排序.md",
     "408/数据结构/第七章/第七章 B+树.md",
+    "408/数据结构/排序.md",
     "408/背背代码.md",
     "408/数据结构/第七章/第七章 B树.md",
     "附件/第七章 B+树.png",
